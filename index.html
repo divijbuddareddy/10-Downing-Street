@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 Downing Street | British Pub & Kitchen</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+:root{
+--emerald:#0f3d2e;
+--gold:#d4af37;
+--burgundy:#6d071a;
+--cream:#f8f4e9;
+--dark:#111111;
+--glass:rgba(255,255,255,.08);
+}
+
+body{
+background:linear-gradient(135deg,#0f3d2e,#111111);
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:15px;
+left:50%;
+transform:translateX(-50%);
+width:92%;
+padding:16px 35px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(15px);
+border-radius:50px;
+z-index:1000;
+border:1px solid rgba(212,175,55,.3);
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:28px;
+color:var(--gold);
+font-weight:700;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:20px;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=2070');
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-family:'Cinzel',serif;
+font-size:5rem;
+color:var(--gold);
+}
+
+.hero p{
+margin:20px 0;
+font-size:1.2rem;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:var(--gold);
+color:black;
+font-weight:700;
+border-radius:50px;
+text-decoration:none;
+}
+
+/* SECTIONS */
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:3rem;
+font-family:'Cinzel',serif;
+color:var(--gold);
+margin-bottom:50px;
+}
+
+/* FEATURE GRID */
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.feature{
+background:var(--glass);
+backdrop-filter:blur(15px);
+padding:25px;
+border-radius:20px;
+text-align:center;
+border:1px solid rgba(255,255,255,.1);
+}
+
+.feature h3{
+color:var(--gold);
+margin-bottom:10px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* MENU */
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:var(--glass);
+backdrop-filter:blur(15px);
+padding:25px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.1);
+}
+
+.card h3{
+color:var(--gold);
+margin-bottom:15px;
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+padding:8px 0;
+border-bottom:1px solid rgba(255,255,255,.08);
+font-size:14px;
+}
+
+/* CONTACT */
+
+.contact{
+background:var(--glass);
+backdrop-filter:blur(15px);
+padding:35px;
+border-radius:20px;
+text-align:center;
+}
+
+iframe{
+width:100%;
+height:350px;
+border:none;
+border-radius:20px;
+margin-top:20px;
+}
+
+/* FOOTER */
+
+footer{
+padding:30px;
+text-align:center;
+background:black;
+margin-top:50px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+width:65px;
+height:65px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+color:white;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.title{
+font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<div class="logo">10 DOWNING STREET</div>
+
+<div>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>THE LONDON CLUB</h1>
+
+<p>
+British Pub • Kitchen • Bar • Live Music
+</p>
+
+<a href="#menu" class="btn">
+Reserve Table
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+🎩 Why Guests Love Us
+</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>🥃 Whiskey Library</h3>
+<p>Premium international labels and rare collections.</p>
+</div>
+
+<div class="feature">
+<h3>🍸 Cocktail Society</h3>
+<p>Signature handcrafted cocktails by expert mixologists.</p>
+</div>
+
+<div class="feature">
+<h3>🍖 British Pub Kitchen</h3>
+<p>Grills, burgers, fish & chips and gourmet pub food.</p>
+</div>
+
+<div class="feature">
+<h3>🎷 Live Music</h3>
+<p>Elegant nightlife and unforgettable evenings.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+📸 Signature Experience
+</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b">
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e">
+<img src="https://images.unsplash.com/photo-1575444758702-4a6b9222336e">
+<img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b">
+
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2 class="title">
+🍸 Menu Collection
+</h2>
+
+<div class="menu">
+
+<div class="card">
+<h3>🥃 Whiskey Library</h3>
+<div class="item"><span>Black Label</span><span>₹595</span></div>
+<div class="item"><span>Chivas Regal</span><span>₹695</span></div>
+<div class="item"><span>Jameson</span><span>₹495</span></div>
+<div class="item"><span>Ballantine's</span><span>₹595</span></div>
+<div class="item"><span>Glenlivet</span><span>₹895</span></div>
+</div>
+
+<div class="card">
+<h3>🍸 Cocktail Society</h3>
+<div class="item"><span>Mojito</span><span>₹495</span></div>
+<div class="item"><span>Margarita</span><span>₹595</span></div>
+<div class="item"><span>Cosmopolitan</span><span>₹595</span></div>
+<div class="item"><span>Martini</span><span>₹695</span></div>
+<div class="item"><span>Long Island</span><span>₹795</span></div>
+</div>
+
+<div class="card">
+<h3>🍺 Beer House</h3>
+<div class="item"><span>Kingfisher</span><span>₹295</span></div>
+<div class="item"><span>Budweiser</span><span>₹345</span></div>
+<div class="item"><span>Heineken</span><span>₹395</span></div>
+<div class="item"><span>Corona</span><span>₹445</span></div>
+<div class="item"><span>Hoegaarden</span><span>₹495</span></div>
+</div>
+
+<div class="card">
+<h3>🍖 Pub Kitchen</h3>
+<div class="item"><span>Fish & Chips</span><span>₹495</span></div>
+<div class="item"><span>Chicken Wings</span><span>₹445</span></div>
+<div class="item"><span>Loaded Nachos</span><span>₹395</span></div>
+<div class="item"><span>Gourmet Burger</span><span>₹495</span></div>
+<div class="item"><span>Grilled Chicken</span><span>₹595</span></div>
+</div>
+
+<div class="card">
+<h3>🍝 Continental</h3>
+<div class="item"><span>Alfredo Pasta</span><span>₹495</span></div>
+<div class="item"><span>Arrabbiata Pasta</span><span>₹495</span></div>
+<div class="item"><span>Lasagna</span><span>₹595</span></div>
+<div class="item"><span>Grilled Fish</span><span>₹695</span></div>
+<div class="item"><span>Steak</span><span>₹795</span></div>
+</div>
+
+<div class="card">
+<h3>🍷 Wine & Spirits</h3>
+<div class="item"><span>Red Wine</span><span>₹495</span></div>
+<div class="item"><span>White Wine</span><span>₹495</span></div>
+<div class="item"><span>Absolut Vodka</span><span>₹495</span></div>
+<div class="item"><span>Bombay Sapphire</span><span>₹595</span></div>
+<div class="item"><span>Bacardi</span><span>₹395</span></div>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">
+📍 Visit Us
+</h2>
+
+<div class="contact">
+
+<h3>10 Downing Street</h3>
+
+<br>
+
+<p>
+3rd Floor, Dainik Bhaskar Mall,<br>
+Behind KFC, DB City Mall,<br>
+Maharana Pratap Nagar,<br>
+Bhopal, Madhya Pradesh 462011
+</p>
+
+<br>
+
+<p>
+📞 +91 81090 18100
+</p>
+
+<br>
+
+<a href="https://maps.google.com/?q=10+Downing+Street+DB+City+Mall+Bhopal"
+target="_blank"
+class="btn">
+
+Open Google Maps
+
+</a>
+
+</div>
+
+<iframe src="https://www.google.com/maps?q=10+Downing+Street+DB+City+Mall+Bhopal&output=embed"></iframe>
+
+</section>
+
+<footer>
+
+<h3>🎩 10 DOWNING STREET</h3>
+
+<p>
+Where London Meets Luxury
+</p>
+
+</footer>
+
+<a href="https://wa.me/918109018100"
+target="_blank"
+class="whatsapp">
+💬
+</a>
+
+</body>
+</html>
